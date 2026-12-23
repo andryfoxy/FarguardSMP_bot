@@ -1,0 +1,17 @@
+# секреты и окружение
+.env
+start_all.sh
+
+# данные и логи
+*.db
+*.log
+
+# бэкапы
+*.bak
+*.bak_*
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
