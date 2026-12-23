@@ -21,6 +21,9 @@ BACKUP_ROOT: str = os.getenv("BACKUP_ROOT", "/home/danya/minecraft/minecraft_bac
 REVIEWS_GROUP_ID: int = int(os.getenv("REVIEWS_GROUP_ID", "0"))
 CHATIK_TOPIC_ID: int = int(os.getenv("CHATIK_TOPIC_ID", "0"))
 
+# Путь к whitelist.json сервера (для пиратских UUID)
+WHITELIST_PATH: str = os.getenv("WHITELIST_PATH", "")
+
 # Данные сообщества
 GROUP_USERNAME: str = os.getenv("GROUP_USERNAME", "")  # например @my_group
 SERVER_IP: str = os.getenv("SERVER_IP", "")
